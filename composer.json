@@ -47,7 +47,7 @@
         "laminas/laminas-servicemanager": "Laminas\\ServiceManager component"
     },
     "replace": {
-      "laminas/laminas-db": "^2.20"
+        "laminas/laminas-db": "2.22.1"
     },
     "autoload": {
         "psr-4": {
