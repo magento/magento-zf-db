@@ -46,7 +46,7 @@
         "laminas/laminas-hydrator": "(^3.2 || ^4.3) Laminas\\Hydrator component for using HydratingResultSets",
         "laminas/laminas-servicemanager": "Laminas\\ServiceManager component"
     },
-    "replace": {
+    "provide": {
         "laminas/laminas-db": "2.22.1"
     },
     "autoload": {
@@ -73,6 +73,7 @@
         "upload-coverage": "coveralls -v"
     },
     "conflict": {
-        "zendframework/zend-db": "*"
+        "zendframework/zend-db": "*",
+        "laminas/laminas-db": "*"
     }
 }
